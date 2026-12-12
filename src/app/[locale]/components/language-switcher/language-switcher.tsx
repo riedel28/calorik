@@ -26,9 +26,7 @@ const LanguageSwitcher = () => {
             aria-label={LANGUAGE_NAMES[code]}
             className={cn(
               'flex h-9 min-w-12 items-center justify-center rounded-[9px] px-3 font-bold text-[13px] uppercase transition-colors focus-visible:outline-2 focus-visible:-outline-offset-1 focus-visible:outline-ring',
-              isActive
-                ? 'bg-primary text-primary-foreground'
-                : 'text-foreground hover:bg-secondary',
+              isActive ? 'bg-accent text-accent-foreground' : 'text-foreground hover:bg-secondary',
             )}
             href={pathname || '/'}
             key={code}
