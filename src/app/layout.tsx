@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next';
 import { Manrope } from 'next/font/google';
 import type { ReactNode } from 'react';
 import { ThemeProvider } from '@/components/providers/theme-provider';
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         >
           {children}
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
